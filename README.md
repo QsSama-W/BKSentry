@@ -1,6 +1,10 @@
-# BKSentry
+# 关于 BKSentry
 
 BKSentry 是一款极简的轻量级服务器集群监控系统。
+
+![BKSentry 展示图](https://raw.githubusercontent.com/QsSama-W/BKSentry/main/image1.png)
+
+## 功能特性
 
 - **实时监控**：CPU、内存、硬盘、网络流量全方位精准展示。
 - **资源占用详情**：精确定位吃资源的异常进程。
