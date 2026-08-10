@@ -26,7 +26,7 @@ BKSentry 是一款极简、轻量级的服务器集群监控系统。采用后�
 * ⚡ **平滑交互**: 纯原生 JS 实现的局部数据刷新，状态更新不闪屏。
 * 🖐️ **拖拽与分组**: 支持设备卡片、分组标签的自由拖动排序；支持基于 `<datalist>` 的自动补全式自定义分组。
 * 🌗 **UI 定制**: 内置 浅色 / 深色 / 跟随系统 / 跟随时间 四套主题模式切换。
-* 🏷️ **设备标识**: 支持绑定国家国旗图标、到期倒计时、公开备注、厂商备注（管理端可见）及官网直达链接。
+* 🏷️ **设备标识**: 支持绑定国家地区旗帜图标、到期倒计时、公开备注、厂商备注（管理端可见）及官网直达链接。
 
 ### 🔒 3.4 安全与运维
 * 🛡️ **访问安全**: 支持开启 TOTP (2FA) 动态口令双重验证。
@@ -43,7 +43,7 @@ BKSentry 是一款极简、轻量级的服务器集群监控系统。采用后�
 <img src="https://github.com/QsSama-W/BKSentry/blob/main/img1.png" style="zoom:50%;" />
 
 **已登录页预览**
-<img src="https://github.com/QsSama-W/BKSentry/blob/main/img2.png" style="zoom:50%;" />
+<img src="https://github.com/QsSama-W/BKSentry/blob/main/img3.png" style="zoom:50%;" />
 
 **编辑服务器模态框预览**
-<img src="https://github.com/QsSama-W/BKSentry/blob/main/img3.png" style="zoom:50%;" />
+<img src="https://github.com/QsSama-W/BKSentry/blob/main/img2.png" style="zoom:50%;" />
